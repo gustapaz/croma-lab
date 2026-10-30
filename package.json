@@ -1,0 +1,26 @@
+{
+  "name": "croma-lab",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --config vite.preview.config.ts",
+    "test": "vitest run",
+    "check": "prettier --check src tests index.html vite.config.ts",
+    "format": "prettier --write src tests index.html vite.config.ts"
+  },
+  "devDependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.0",
+    "@fontsource/bebas-neue": "^5.3.0",
+    "@types/node": "^24.19.2",
+    "prettier": "^3.9.10",
+    "typescript": "~6.0.3",
+    "vite": "^7.3.0",
+    "vitest": "^5.0.5"
+  },
+  "dependencies": {
+    "@builder.io/qwik": "^1.20.2"
+  }
+}
